@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem IoT Smart Home — Syahrul Dzaki Abdullah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="nav">
+        <a href="index.html" class="logo">SD<span>.dev</span></a>
+        <div class="nav-links">
+            <a href="index.html#tentang">Tentang</a>
+            <a href="index.html#karya">Karya</a>
+            <a href="index.html#keahlian">Keahlian</a>
+            <a href="index.html#kontak">Kontak</a>
+        </div>
+        <button class="nav-toggle" aria-label="Buka menu">☰</button>
+    </nav>
+
+    <main class="wrap">
+        <p class="breadcrumb"><a href="index.html">Beranda</a> / <a href="index.html#karya">Karya</a> / Sistem IoT Smart Home</p>
+
+        <div class="detail-hero">
+            <div>
+                <span class="cat">Internet of Things</span>
+                <h1>Sistem IoT Smart Home</h1>
+            </div>
+        </div>
+
+        <div class="detail-visual">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="16" y="16" width="16" height="16" rx="2"/><line x1="24" y1="4" x2="24" y2="16"/><line x1="24" y1="32" x2="24" y2="44"/><line x1="4" y1="24" x2="16" y2="24"/><line x1="32" y1="24" x2="44" y2="24"/></svg>
+        </div>
+
+        <div class="detail-body">
+            <div class="detail-copy reveal">
+                <h3>Tentang Proyek</h3>
+                <p>Sistem ini memungkinkan beberapa perangkat rumah, seperti lampu dan sensor suhu, untuk dikendalikan dan dipantau dari jarak jauh melalui satu antarmuka sederhana.</p>
+                <p>Mikrokontroler ESP32 digunakan sebagai otak setiap perangkat, berkomunikasi melalui protokol MQTT ke broker pusat, lalu diteruskan ke flow otomasi yang disusun menggunakan Node-RED.</p>
+                <p>Proyek ini menjadi latihan praktis dalam menggabungkan hardware, jaringan, dan logika otomasi menjadi satu sistem yang responsif dan dapat diandalkan.</p>
+                <h3>Yang Dikerjakan</h3>
+                <ul>
+                    <li>Kontrol perangkat on/off dari aplikasi web</li>
+                    <li>Monitoring suhu &amp; kelembaban real-time</li>
+                    <li>Automasi berbasis kondisi (jika-maka)</li>
+                    <li>Komunikasi ringan via protokol MQTT</li>
+                </ul>
+            </div>
+
+            <aside class="spec-panel reveal">
+                <h4>Spesifikasi Proyek</h4>
+                <div class="spec-row"><span>Kategori</span><span>Internet of Things</span></div>
+                <div class="spec-row"><span>Platform</span><span>Embedded + Web</span></div>
+                <div class="spec-row"><span>Status</span><span>Selesai</span></div>
+                <div class="spec-row"><span>Tahun</span><span>2024</span></div>
+                <div class="spec-row"><span>Peran</span><span>IoT &amp; Firmware Developer</span></div>
+                <h4 style="margin-top:26px;">Tools &amp; Teknologi</h4>
+                <div class="tools-list">
+                    <span>ESP32</span>
+                    <span>MQTT</span>
+                    <span>Node-RED</span>
+                    <span>C++</span>
+                </div>
+            </aside>
+        </div>
+
+        <div class="detail-nav">
+            <a class="prev" href="karya-5.html"><small>← Sebelumnya</small>Dashboard Analitik Data</a>
+            <a class="next" href="karya-1.html"><small>Selanjutnya →</small>Sistem Informasi Akademik</a>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <span>© 2026 Syahrul Dzaki Abdullah.</span>
+        <span>Dibangun dengan HTML, CSS &amp; JavaScript.</span>
+    </footer>
+
+    <div class="statusbar">
+        <div class="sb-left">
+            <span><span class="dot"></span> main</span>
+            <span>UTF-8</span>
+            <span>LF</span>
+        </div>
+        <div class="sb-center" id="sb-status">status: open for internship</div>
+        <div class="sb-right">
+            <span id="sb-clock">00:00:00</span>
+            <span class="blink">●</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
